@@ -16,7 +16,7 @@
       rel="stylesheet"
     />
     <script type="module" crossorigin src="/project-group3/index.js"></script>
-    <link rel="stylesheet" crossorigin href="/project-group3/assets/index-CN3R4rH5.css">
+    <link rel="stylesheet" crossorigin href="/project-group3/assets/index-B-V56lOZ.css">
   </head>
   <body>
     <header class="header">
@@ -521,7 +521,76 @@
 </section>
 
       <section class="support">
-  <div class="container"></div>
+  <div class="container support-container">
+    <div class="support-left">
+      <div class="support-info">
+        <h2 class="support-title">Залишились питання? Зв'яжіться з нами!</h2>
+        <h3 class="support-subtitle">Ми тут, щоб допомогти!</h3>
+      </div>
+
+      <form action="#" method="POST" class="support-form">
+        <div class="support-field">
+          <label class="support-label" for="name">Ім'я</label>
+          <input
+            class="support-input"
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Введіть ваше ім'я"
+          />
+          <!--        <p class="support-error"></p> -->
+        </div>
+
+        <div class="support-field">
+          <label class="support-label" for="email">Електронна пошта</label>
+          <input
+            class="support-input"
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Введіть вашу пошту"
+          />
+          <!--        <p class="support-error"></p> -->
+        </div>
+
+        <div class="support-field">
+          <label class="support-label" for="message">Повідомлення</label>
+          <textarea
+            class="support-textarea"
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Введіть своє повідомлення..."
+          ></textarea>
+          <!--       <p class="support-error"></p> -->
+        </div>
+
+        <button type="submit" class="support-button">Надіслати</button>
+      </form>
+    </div>
+
+    <div class="support-image">
+      <picture>
+        <source
+          media="(min-width: 1440px)"
+          srcset="/project-group3/assets/support-CUgoBvyZ.png 1x, /project-group3/assets/support@2x-CAtalEyT.png 2x"
+        />
+        <source
+          media="(min-width: 768px)"
+          srcset="/project-group3/assets/support-DRx8LVXP.png 1x, /project-group3/assets/support@2x-DoLPtrL0.png 2x"
+        />
+        <source
+          media="(max-width: 767px)"
+          srcset="/project-group3/assets/support-IkPtgZfN.png 1x, /project-group3/assets/support@2x-zU-rjfZg.png 2x"
+        />
+        <img
+          class="support-photo"
+          src="/project-group3/assets/support-IkPtgZfN.png"
+          alt="Еко сумка на столі"
+        />
+      </picture>
+    </div>
+  </div>
 </section>
 
     </main>
